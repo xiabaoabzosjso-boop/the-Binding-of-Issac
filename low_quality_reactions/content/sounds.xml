@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sounds root="sfx/">
+    <sound name="LQR_Disgusted"><sample weight="1" path="lqr_disgusted.wav"/></sound>
+    <sound name="LQR_Despair"><sample weight="1" path="lqr_despair.wav"/></sound>
+    <sound name="LQR_Angry"><sample weight="1" path="lqr_angry.wav"/></sound>
+</sounds>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<costumes anm2root="gfx/characters/">
+    <costume anm2path="lqr_face_disgusted.anm2" type="none" priority="99"/>
+    <costume anm2path="lqr_face_despair.anm2" type="none" priority="99"/>
+    <costume anm2path="lqr_face_angry.anm2" type="none" priority="99"/>
+    <costume anm2path="lqr_face_deadpan.anm2" type="none" priority="99"/>
+    <costume anm2path="lqr_face_reluctant.anm2" type="none" priority="99"/>
+</costumes>
